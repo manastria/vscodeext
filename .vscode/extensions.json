@@ -1,0 +1,19 @@
+{
+    "recommendations": [
+        "jca02266.align-columns",
+        "adpyke.codesnap",
+        "nepaul.editorconfiggenerator",
+        "editorconfig.editorconfig",
+        "mhutchie.git-graph",
+        "donjayamanne.githistory",
+        "github.remotehub",
+        "quentinguidee.gitignore-ultimate",
+        "yzhang.markdown-all-in-one",
+        "takumii.markdowntable",
+        "takumii.markdown-toc-num",
+        "davidanson.vscode-markdownlint",
+        "christian-kohler.path-intellisense",
+        "ms-vscode-remote.remote-ssh",
+        "ms-vscode-remote.remote-ssh-edit"
+    ]
+}
